@@ -1,0 +1,16 @@
+{
+  "name": "Gacha Life Web — Play + Text Studio",
+  "short_name": "Gacha Life Web",
+  "description": "Play the original Gacha Life 1.1.3 in your browser, with a Text Studio for captions and a phone-friendly typing tray.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f0b2a",
+  "theme_color": "#17123a",
+  "icons": [
+    { "src": "assets/icon-48.png", "sizes": "48x48", "type": "image/png" },
+    { "src": "assets/icon-128.png", "sizes": "128x128", "type": "image/png" },
+    { "src": "assets/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
