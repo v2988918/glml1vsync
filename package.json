@@ -1,0 +1,14 @@
+{
+  "name": "gacha-life-coop-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Co-op room server for Gacha Life Web (node server.mjs). Only server.mjs and this file are needed on the server host.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
